@@ -1,0 +1,1 @@
+{"name":"Local: NPalindrom","url":"d:\\Alphaite course\\Alpha\\DSA Java\\NPalindrom.java","tests":[{"id":1775323804861,"input":"naman","output":"true"},{"id":1775323924124,"input":"Priyanshu","output":"false"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\Alphaite course\\Alpha\\DSA Java\\NPalindrom.java","group":"local","local":true}
